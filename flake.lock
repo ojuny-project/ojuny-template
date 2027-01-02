@@ -3166,11 +3166,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798907835,
-        "narHash": "sha256-rFQUrhpAtKHxMz7sKISNLU4uTJy9yU6MywhOpcHgUZE=",
+        "lastModified": 1798915921,
+        "narHash": "sha256-7Qz3cfKTJq7WCm43sGvGQ+xRSpYiKc9sgAroDlLq/Uw=",
         "owner": "ojuny-project",
         "repo": "vgit",
-        "rev": "8ddd78af7f5f367c0632eedb7726fa8d3e6d52a4",
+        "rev": "b47464905e4a376cd10cc839e4ec044594f6cbf0",
         "type": "github"
       },
       "original": {
